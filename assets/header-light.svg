@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="title desc">
+<title id="title">Muhammad Haris Hassan — AI engineer</title>
+<desc id="desc">RAG, agents and MCP security where safety is enforced by the database and tests. Karachi, Pakistan, remote.</desc>
+<defs>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M24 0H0V24" fill="none" stroke="rgba(11,13,16,0.10)" stroke-width="1"/>
+  </pattern>
+  <linearGradient id="fade" x1="0" x2="1">
+    <stop offset="0" stop-color="#f6f7f9" stop-opacity="1"/>
+    <stop offset="0.55" stop-color="#f6f7f9" stop-opacity="0.85"/>
+    <stop offset="1" stop-color="#f6f7f9" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<style>
+  .k { font: 600 12px ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, 'Liberation Mono', monospace; letter-spacing: 2.4px; fill: #5a6472; }
+  .name { font: 700 54px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; fill: #0b0d10; letter-spacing: -1.2px; }
+  .dot { fill: #2f62b8; }
+  .role { font: 500 21px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; fill: #3d4653; }
+  .rot { font: 500 15px ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, 'Liberation Mono', monospace; fill: #2f62b8; opacity: 0; animation: rot 9s infinite; }
+  .meta { font: 500 12px ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, 'Liberation Mono', monospace; fill: #5a6472; letter-spacing: 1.2px; }
+  .struts line { stroke: rgba(11,13,16,0.24); stroke-width: 1; }
+  .node { fill: #0b0d10; animation: pulse 4.2s ease-in-out infinite; }
+  .sig { stroke: #2f62b8; stroke-width: 2.2; stroke-linecap: round; animation: travel 3.6s linear infinite; }
+  .caret { fill: #2f62b8; animation: blink 1.1s steps(1) infinite; }
+  @keyframes rot { 0% { opacity: 0; transform: translateY(6px); } 4% { opacity: 1; transform: none; }
+                    30% { opacity: 1; } 33.3% { opacity: 0; } 100% { opacity: 0; } }
+  @keyframes pulse { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+  @keyframes travel { to { stroke-dashoffset: 0; } }
+  @keyframes blink { 50% { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) {
+    .rot, .node, .sig, .caret { animation: none; }
+    .rot { opacity: 0; } .rot:first-of-type { opacity: 1; }
+    .sig { display: none; }
+  }
+</style>
+<rect width="1200" height="320" rx="14" fill="#f6f7f9"/>
+<rect width="1200" height="320" rx="14" fill="url(#grid)"/>
+<g class="struts"><line x1="972.0" y1="189.3" x2="986.8" y2="161.4"/><line x1="972.0" y1="189.3" x2="934.0" y2="161.1"/><line x1="1143.2" y1="55.9" x2="1103.0" y2="111.8"/><line x1="1143.2" y1="55.9" x2="1167.0" y2="122.0"/><line x1="1090.3" y1="168.2" x2="1090.9" y2="151.4"/><line x1="1090.3" y1="168.2" x2="1060.1" y2="121.9"/><line x1="1148.2" y1="146.3" x2="1142.7" y2="139.7"/><line x1="1148.2" y1="146.3" x2="1149.2" y2="189.3"/><line x1="1148.2" y1="146.3" x2="1167.0" y2="122.0"/><line x1="789.2" y1="52.8" x2="763.5" y2="115.3"/><line x1="789.2" y1="52.8" x2="809.5" y2="115.2"/><line x1="1142.7" y1="139.7" x2="1149.2" y2="189.3"/><line x1="1142.7" y1="139.7" x2="1167.0" y2="122.0"/><line x1="763.5" y1="115.3" x2="740.7" y2="121.0"/><line x1="763.5" y1="115.3" x2="809.5" y2="115.2"/><line x1="740.7" y1="121.0" x2="809.5" y2="115.2"/><line x1="897.6" y1="246.0" x2="856.3" y2="162.5"/><line x1="897.6" y1="246.0" x2="934.0" y2="161.1"/><line x1="986.8" y1="161.4" x2="1027.0" y2="148.2"/><line x1="986.8" y1="161.4" x2="934.0" y2="161.1"/><line x1="986.8" y1="161.4" x2="972.0" y2="119.5"/><line x1="846.2" y1="143.7" x2="856.3" y2="162.5"/><line x1="846.2" y1="143.7" x2="889.7" y2="68.6"/><line x1="846.2" y1="143.7" x2="809.5" y2="115.2"/><line x1="846.2" y1="143.7" x2="799.7" y2="179.2"/><line x1="856.3" y1="162.5" x2="799.7" y2="179.2"/><line x1="1027.0" y1="148.2" x2="1060.1" y2="121.9"/><line x1="765.1" y1="221.9" x2="776.6" y2="256.4"/><line x1="765.1" y1="221.9" x2="799.7" y2="179.2"/><line x1="1090.9" y1="151.4" x2="1103.0" y2="111.8"/><line x1="1090.9" y1="151.4" x2="1060.1" y2="121.9"/><line x1="1103.0" y1="111.8" x2="1060.1" y2="121.9"/><line x1="889.7" y1="68.6" x2="917.4" y2="39.8"/><line x1="917.4" y1="39.8" x2="972.0" y2="119.5"/><line x1="934.0" y1="161.1" x2="972.0" y2="119.5"/><line x1="776.6" y1="256.4" x2="799.7" y2="179.2"/></g>
+<g><line class="sig" style="animation-delay:0.00s;stroke-dasharray:14 32;stroke-dashoffset:46;--len:46" x1="972.0" y1="189.3" x2="986.8" y2="161.4"/><line class="sig" style="animation-delay:0.45s;stroke-dasharray:14 17;stroke-dashoffset:31;--len:31" x1="1090.3" y1="168.2" x2="1090.9" y2="151.4"/><line class="sig" style="animation-delay:0.90s;stroke-dasharray:14 31;stroke-dashoffset:45;--len:45" x1="1148.2" y1="146.3" x2="1167.0" y2="122.0"/><line class="sig" style="animation-delay:1.35s;stroke-dasharray:14 30;stroke-dashoffset:44;--len:44" x1="1142.7" y1="139.7" x2="1167.0" y2="122.0"/><line class="sig" style="animation-delay:1.80s;stroke-dasharray:14 93;stroke-dashoffset:107;--len:107" x1="897.6" y1="246.0" x2="856.3" y2="162.5"/><line class="sig" style="animation-delay:2.25s;stroke-dasharray:14 44;stroke-dashoffset:58;--len:58" x1="986.8" y1="161.4" x2="972.0" y2="119.5"/><line class="sig" style="animation-delay:2.70s;stroke-dasharray:14 58;stroke-dashoffset:72;--len:72" x1="846.2" y1="143.7" x2="799.7" y2="179.2"/><line class="sig" style="animation-delay:3.15s;stroke-dasharray:14 55;stroke-dashoffset:69;--len:69" x1="765.1" y1="221.9" x2="799.7" y2="179.2"/><line class="sig" style="animation-delay:3.60s;stroke-dasharray:14 40;stroke-dashoffset:54;--len:54" x1="889.7" y1="68.6" x2="917.4" y2="39.8"/></g>
+<g><circle class="node" style="animation-delay:0.0s" cx="972.0" cy="189.3" r="3.4"/><circle class="node" style="animation-delay:0.6s" cx="1143.2" cy="55.9" r="2.2"/><circle class="node" style="animation-delay:1.2s" cx="1090.3" cy="168.2" r="2.2"/><circle class="node" style="animation-delay:1.8s" cx="1148.2" cy="146.3" r="2.2"/><circle class="node" style="animation-delay:2.4s" cx="789.2" cy="52.8" r="2.2"/><circle class="node" style="animation-delay:3.0s" cx="1142.7" cy="139.7" r="3.4"/><circle class="node" style="animation-delay:3.6s" cx="763.5" cy="115.3" r="2.2"/><circle class="node" style="animation-delay:0.0s" cx="740.7" cy="121.0" r="2.2"/><circle class="node" style="animation-delay:0.6s" cx="897.6" cy="246.0" r="2.2"/><circle class="node" style="animation-delay:1.2s" cx="986.8" cy="161.4" r="2.2"/><circle class="node" style="animation-delay:1.8s" cx="846.2" cy="143.7" r="3.4"/><circle class="node" style="animation-delay:2.4s" cx="856.3" cy="162.5" r="2.2"/><circle class="node" style="animation-delay:3.0s" cx="1027.0" cy="148.2" r="2.2"/><circle class="node" style="animation-delay:3.6s" cx="765.1" cy="221.9" r="2.2"/><circle class="node" style="animation-delay:0.0s" cx="1090.9" cy="151.4" r="2.2"/><circle class="node" style="animation-delay:0.6s" cx="1103.0" cy="111.8" r="3.4"/><circle class="node" style="animation-delay:1.2s" cx="889.7" cy="68.6" r="2.2"/><circle class="node" style="animation-delay:1.8s" cx="1149.2" cy="189.3" r="2.2"/><circle class="node" style="animation-delay:2.4s" cx="809.5" cy="115.2" r="2.2"/><circle class="node" style="animation-delay:3.0s" cx="917.4" cy="39.8" r="2.2"/><circle class="node" style="animation-delay:3.6s" cx="934.0" cy="161.1" r="3.4"/><circle class="node" style="animation-delay:0.0s" cx="1167.0" cy="122.0" r="2.2"/><circle class="node" style="animation-delay:0.6s" cx="776.6" cy="256.4" r="2.2"/><circle class="node" style="animation-delay:1.2s" cx="799.7" cy="179.2" r="2.2"/><circle class="node" style="animation-delay:1.8s" cx="972.0" cy="119.5" r="2.2"/><circle class="node" style="animation-delay:2.4s" cx="1060.1" cy="121.9" r="3.4"/></g>
+<rect width="760" height="320" fill="url(#fade)"/>
+<rect x="0.5" y="0.5" width="1199" height="319" rx="14" fill="none" stroke="rgba(11,13,16,0.24)"/>
+<text class="k" x="64" y="62">FIG. 01 — M-HARIS346 · KARACHI, PK · UTC+05:00 · REMOTE</text>
+<text class="name" x="64" y="132">Muhammad Haris Hassan<tspan class="dot">.</tspan></text>
+<text class="role" x="64" y="176">AI engineer · RAG · agents · MCP security</text>
+<rect class="caret" x="56" y="222" width="3" height="18"/>
+<text class="rot" style="animation-delay:0s" x="64" y="236">Safety enforced by the database and by tests, not by the prompt.</text><text class="rot" style="animation-delay:3s" x="64" y="236">Every number in a README comes from a stored, re-runnable run.</text><text class="rot" style="animation-delay:6s" x="64" y="236">Exited founder: MediScan+'s verification engine was sold.</text>
+<text class="meta" x="64" y="282">PROOF OVER CLAIMS — LIMITATIONS IN EVERY README</text>
+</svg>

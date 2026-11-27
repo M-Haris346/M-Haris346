@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" width="600" height="220" role="img" aria-label="zero-trust-rag: Multi-tenant RAG where access control lives in PostgreSQL Row-Level Security, not in app filters and not in the prompt.">
+<style>
+  .k { font: 600 11px ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, 'Liberation Mono', monospace; letter-spacing: 2px; fill: #5a6472; }
+  .t { font: 700 26px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; fill: #0b0d10; letter-spacing: -0.4px; }
+  .b { font: 400 15px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; fill: #3d4653; }
+  .tg { font: 500 12px ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, 'Liberation Mono', monospace; fill: #3d4653; }
+  .st { font: 600 11px ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, 'Liberation Mono', monospace; letter-spacing: 1px; fill: #2e8a5e; }
+  .arrow { fill: none; stroke: #2f62b8; stroke-width: 2; animation: nudge 2.4s ease-in-out infinite; }
+  @keyframes nudge { 0%,100% { transform: translateX(0); } 50% { transform: translateX(4px); } }
+  @media (prefers-reduced-motion: reduce) { .arrow { animation: none; } }
+</style>
+<rect x="0.5" y="0.5" width="599" height="219" rx="12" fill="#ffffff" stroke="rgba(11,13,16,0.24)"/>
+<rect x="0" y="0" width="4" height="220" rx="2" fill="#2f62b8"/>
+<text class="k" x="28" y="36">FIG. 03</text>
+<rect x="450" y="21" width="122" height="22" rx="11" fill="none" stroke="#2e8a5e"/>
+<text class="st" x="511.2" y="36" text-anchor="middle">BUILT · TESTED</text>
+<text class="t" x="28" y="74">zero-trust-rag</text>
+<path class="arrow" d="M548 66 l10 0 m-5 -5 l5 5 l-5 5"/>
+<text class="b" x="28" y="104">Multi-tenant RAG where access control lives in</text><text class="b" x="28" y="126">PostgreSQL Row-Level Security, not in app filters</text><text class="b" x="28" y="148">and not in the prompt.</text>
+<rect x="28" y="174" width="38" height="24" rx="12" fill="none" stroke="rgba(11,13,16,0.24)"/><text class="tg" x="46.8" y="190" text-anchor="middle">RAG</text><rect x="73.6" y="174" width="74" height="24" rx="12" fill="none" stroke="rgba(11,13,16,0.24)"/><text class="tg" x="110.4" y="190" text-anchor="middle">pgvector</text><rect x="155.2" y="174" width="66" height="24" rx="12" fill="none" stroke="rgba(11,13,16,0.24)"/><text class="tg" x="188.4" y="190" text-anchor="middle">FastAPI</text><rect x="229.6" y="174" width="81" height="24" rx="12" fill="none" stroke="rgba(11,13,16,0.24)"/><text class="tg" x="270.0" y="190" text-anchor="middle">LangGraph</text>
+</svg>

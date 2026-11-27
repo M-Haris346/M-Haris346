@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" width="600" height="220" role="img" aria-label="aerosense-aqi: Our first 99.5% accuracy was target leakage. Rebuilt as a next-day forecast with baselines. Synthetic data, stated up front.">
+<style>
+  .k { font: 600 11px ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, 'Liberation Mono', monospace; letter-spacing: 2px; fill: #7e8897; }
+  .t { font: 700 26px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; fill: #f2f4f7; letter-spacing: -0.4px; }
+  .b { font: 400 15px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; fill: #aeb8c6; }
+  .tg { font: 500 12px ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, 'Liberation Mono', monospace; fill: #aeb8c6; }
+  .st { font: 600 11px ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, 'Liberation Mono', monospace; letter-spacing: 1px; fill: #d9a55b; }
+  .arrow { fill: none; stroke: #4c83d8; stroke-width: 2; animation: nudge 2.4s ease-in-out infinite; }
+  @keyframes nudge { 0%,100% { transform: translateX(0); } 50% { transform: translateX(4px); } }
+  @media (prefers-reduced-motion: reduce) { .arrow { animation: none; } }
+</style>
+<rect x="0.5" y="0.5" width="599" height="219" rx="12" fill="#111419" stroke="rgba(174,184,198,0.30)"/>
+<rect x="0" y="0" width="4" height="220" rx="2" fill="#4c83d8"/>
+<text class="k" x="28" y="36">FIG. 04</text>
+<rect x="391" y="21" width="181" height="22" rx="11" fill="none" stroke="#d9a55b"/>
+<text class="st" x="481.6" y="36" text-anchor="middle">TEAM LEAD · COURSEWORK</text>
+<text class="t" x="28" y="74">aerosense-aqi</text>
+<path class="arrow" d="M548 66 l10 0 m-5 -5 l5 5 l-5 5"/>
+<text class="b" x="28" y="104">Our first 99.5% accuracy was target leakage.</text><text class="b" x="28" y="126">Rebuilt as a next-day forecast with baselines.</text><text class="b" x="28" y="148">Synthetic data, stated up front.</text>
+<rect x="28" y="174" width="30" height="24" rx="12" fill="none" stroke="rgba(174,184,198,0.30)"/><text class="tg" x="43.2" y="190" text-anchor="middle">ML</text><rect x="66.4" y="174" width="110" height="24" rx="12" fill="none" stroke="rgba(174,184,198,0.30)"/><text class="tg" x="121.2" y="190" text-anchor="middle">leakage audit</text><rect x="184.0" y="174" width="102" height="24" rx="12" fill="none" stroke="rgba(174,184,198,0.30)"/><text class="tg" x="235.2" y="190" text-anchor="middle">scikit-learn</text><rect x="294.4" y="174" width="81" height="24" rx="12" fill="none" stroke="rgba(174,184,198,0.30)"/><text class="tg" x="334.8" y="190" text-anchor="middle">Streamlit</text>
+</svg>

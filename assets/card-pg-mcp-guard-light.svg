@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" width="600" height="220" role="img" aria-label="pg-mcp-guard: Read-only Postgres MCP server. The database enforces safety first: forced RLS, column grants, least privilege. Tested with the validator off.">
+<style>
+  .k { font: 600 11px ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, 'Liberation Mono', monospace; letter-spacing: 2px; fill: #5a6472; }
+  .t { font: 700 26px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; fill: #0b0d10; letter-spacing: -0.4px; }
+  .b { font: 400 15px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; fill: #3d4653; }
+  .tg { font: 500 12px ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, 'Liberation Mono', monospace; fill: #3d4653; }
+  .st { font: 600 11px ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, 'Liberation Mono', monospace; letter-spacing: 1px; fill: #2e8a5e; }
+  .arrow { fill: none; stroke: #2f62b8; stroke-width: 2; animation: nudge 2.4s ease-in-out infinite; }
+  @keyframes nudge { 0%,100% { transform: translateX(0); } 50% { transform: translateX(4px); } }
+  @media (prefers-reduced-motion: reduce) { .arrow { animation: none; } }
+</style>
+<rect x="0.5" y="0.5" width="599" height="219" rx="12" fill="#ffffff" stroke="rgba(11,13,16,0.24)"/>
+<rect x="0" y="0" width="4" height="220" rx="2" fill="#2f62b8"/>
+<text class="k" x="28" y="36">FIG. 02</text>
+<rect x="480" y="21" width="92" height="22" rx="11" fill="none" stroke="#2e8a5e"/>
+<text class="st" x="526.0" y="36" text-anchor="middle">BUILT · CI</text>
+<text class="t" x="28" y="74">pg-mcp-guard</text>
+<path class="arrow" d="M548 66 l10 0 m-5 -5 l5 5 l-5 5"/>
+<text class="b" x="28" y="104">Read-only Postgres MCP server. The database</text><text class="b" x="28" y="126">enforces safety first: forced RLS, column grants,</text><text class="b" x="28" y="148">least privilege. Tested with the validator off.</text>
+<rect x="28" y="174" width="38" height="24" rx="12" fill="none" stroke="rgba(11,13,16,0.24)"/><text class="tg" x="46.8" y="190" text-anchor="middle">MCP</text><rect x="73.6" y="174" width="88" height="24" rx="12" fill="none" stroke="rgba(11,13,16,0.24)"/><text class="tg" x="117.6" y="190" text-anchor="middle">PostgreSQL</text><rect x="169.6" y="174" width="38" height="24" rx="12" fill="none" stroke="rgba(11,13,16,0.24)"/><text class="tg" x="188.4" y="190" text-anchor="middle">RLS</text><rect x="215.2" y="174" width="59" height="24" rx="12" fill="none" stroke="rgba(11,13,16,0.24)"/><text class="tg" x="244.8" y="190" text-anchor="middle">pglast</text>
+</svg>
