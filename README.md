@@ -29,7 +29,7 @@ private company. I study for a BS in Artificial Intelligence at DUET Karachi.
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/card-proveflow-dark.svg">
           <source media="(prefers-color-scheme: light)" srcset="assets/card-proveflow-light.svg">
-          <img alt="proveflow: maps MCP tool flows and measures prompt-injection exfiltration in a sandboxed schema twin" src="assets/card-proveflow-dark.svg" width="100%">
+          <img alt="proveflow: maps MCP tool flows and measures prompt-injection exfiltration in a guarded schema twin" src="assets/card-proveflow-dark.svg" width="100%">
         </picture>
       </a>
       <sub>One small paid campaign (n=30, one model) found 0 compromises. That is a lower bound, not a safety result; a positive control shows the pipeline can catch one.</sub>

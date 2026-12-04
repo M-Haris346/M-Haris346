@@ -154,7 +154,7 @@ CARDS = [
         "lines": [
             "Maps the tool flows in an MCP setup and measures",
             "whether a prompt injection can carry data out,",
-            "inside a sandboxed schema twin.",
+            "inside a guarded schema twin.",
         ],
         "tags": ["MCP", "prompt injection", "CLI", "Python"],
     },
